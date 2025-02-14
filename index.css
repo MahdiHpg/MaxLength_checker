@@ -1,0 +1,71 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(39, 33, 75);
+}
+
+.formPart {
+  position: relative;
+  width: 400px;
+  height: auto;
+  display: block;
+  background-color: #fff;
+  border-radius: 5px;
+  padding: 20px 10px;
+}
+
+form {
+  position: relative;
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+
+input {
+  width: 100%;
+  height: 50px;
+  display: block;
+  border-radius: 10px;
+  padding: 0 60px 0 10px;
+  font-size: 18px;
+}
+/* input:focus {
+  border: 3px solid #06855a !important;
+  outline: #06855a !important;
+} */
+
+/* span checker */
+.checker {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translate(0, -50%);
+  font-size: 18px;
+  border-left: 1px solid #ddd;
+  width: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.checkerMsg {
+  width: 100%;
+  display: block;
+  margin-top: 20px !important;
+  font-size: 18px;
+  color: red;
+  direction: rtl;
+  font-weight: bold;
+}
